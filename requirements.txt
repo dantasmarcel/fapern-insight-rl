@@ -1,4 +1,44 @@
+# ==========================
+# Reinforcement Learning
+# ==========================
 gymnasium
 numpy
 pandas
 matplotlib
+
+# ==========================
+# Environment
+# ==========================
+python-dotenv
+
+# ==========================
+# OpenAI / Gemini
+# ==========================
+openai
+google-genai
+
+# ==========================
+# LangChain
+# ==========================
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+langchain-huggingface
+
+# ==========================
+# Vector Database
+# ==========================
+chromadb
+
+# ==========================
+# Embeddings
+# ==========================
+sentence-transformers
+transformers
+torch
+
+# ==========================
+# PDF
+# ==========================
+pypdf
